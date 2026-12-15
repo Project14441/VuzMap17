@@ -1,0 +1,4 @@
+tkintermapview>=1.29
+geopy>=2.4
+openpyxl>=3.1
+pyinstaller>=6.0
